@@ -29,7 +29,7 @@ Wasil is a bilingual (Arabic/English) digital assistant for passengers of Darb, 
 
 - **Program:** Building AI Agent Systems
 - **Reference:** SDAIA Academy AE-203 course labs
-- **Author:** Sarah Aldhawyan (individual project; all stages built by the author)
+- **Author:** Sarah Aldhawyan 
 
 ## Project Objectives by Stage
 
